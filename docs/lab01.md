@@ -30,7 +30,7 @@
 - **Integration Testing** ทดสอบการรับส่งข้อมูลวันที่ระหว่างโปรแกรมและฐานข้อมูล เพื่อให้มั่นใจว่าข้อมูลปี 2000 ไม่ถูกตีความเป็นปี 1900
 - **System Testing** จำลองการเปลี่ยนปีจาก 1999 เป็น 2000 ในสภาพแวดล้อมทดสอบ เพื่อประเมินการทำงานของระบบโดยรวม เช่น การคำนวณอายุ วันหมดอายุ และการจัดเรียงข้อมูลตามวันที่
 
- Unit Testing เป็นระดับที่ควรตรวจพบข้อบกพร่องได้ตั้งแต่ระยะแรก โดยใช้เทคนิคการทดสอบค่าขอบเขต (Boundary Value Analysis)
+ กลุ่มเห็นว่า Unit Testing เป็นระดับที่ควรตรวจพบข้อบกพร่องได้ตั้งแต่ระยะแรก โดยใช้เทคนิคการทดสอบค่าขอบเขต (Boundary Value Analysis)
 
 แหล่งอ้างอิง GAO (1998)
 
@@ -38,3 +38,7 @@
 
 - National Institute of Standards and Technology (NIST). (1998). Daley Says NIST to Help Small Manufacturers Avoid 'Millennium Bug'. https://www.nist.gov/news-events/news/1998/05/daley-says-nist-help-small-manufacturers-avoid-millennium-bug
 - United States General Accounting Office (GAO). (1998). Year 2000 Computing Crisis: A Testing Guide. https://www.gao.gov/assets/aimd-10.1.21.pdf
+
+## การใช้ AI
+
+กลุ่มใช้ AI เป็นเครื่องมือสนับสนุนการค้นคว้าแหล่งข้อมูล การอธิบายแนวคิดทาง Software Testing การวิเคราะห์กรณีศึกษา Y2K และการเรียบเรียงเนื้อหาให้สอดคล้องกับวัตถุประสงค์ของงาน รวมถึงเสนอแนวทางการวิเคราะห์และเรียบเรียงเนื้อหาในหัวข้อ 4 ถึง 5
