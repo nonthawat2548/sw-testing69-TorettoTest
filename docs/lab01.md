@@ -45,7 +45,7 @@ U.S. Senate (1999), The Guardian (2001) และ MOFA Japan (2000)
 - **Integration Testing** ทดสอบการรับส่งข้อมูลวันที่ระหว่างโปรแกรมและฐานข้อมูล เพื่อให้มั่นใจว่าข้อมูลปี 2000 ไม่ถูกตีความเป็นปี 1900
 - **System Testing** จำลองการเปลี่ยนปีจาก 1999 เป็น 2000 ในสภาพแวดล้อมทดสอบ เพื่อประเมินการทำงานของระบบโดยรวม เช่น การคำนวณอายุ วันหมดอายุ และการจัดเรียงข้อมูลตามวันที่
 
- Unit Testing เป็นระดับที่ควรตรวจพบข้อบกพร่องได้ตั้งแต่ระยะแรก โดยใช้เทคนิคการทดสอบค่าขอบเขต (Boundary Value Analysis)
+ กลุ่มเห็นว่า Unit Testing เป็นระดับที่ควรตรวจพบข้อบกพร่องได้ตั้งแต่ระยะแรก โดยใช้เทคนิคการทดสอบค่าขอบเขต (Boundary Value Analysis)
 
 แหล่งอ้างอิง GAO (1998)
 
@@ -61,3 +61,7 @@ U.S. Senate (1999), The Guardian (2001) และ MOFA Japan (2000)
 - - U.S. Senate Special Committee on the Year 2000 Technology Problem. (1999). *Investigating the Impact of the Year 2000 Problem* (S. Prt. 106-10). https://www.govinfo.gov/content/pkg/GPO-CPRT-106sprt10/pdf/GPO-CPRT-106sprt10.pdf
 - Wainwright, M. (2001, September 14). *NHS faces huge damages bill after millennium bug error*. The Guardian. https://www.theguardian.com/uk/2001/sep/14/martinwainwright
 - Ministry of Foreign Affairs of Japan. (2000, January 1). *Y2K Situation in Japan Update*. https://www.mofa.go.jp/y2k/kinfo_00028.html
+
+## การใช้ AI
+
+กลุ่มใช้ AI เป็นเครื่องมือสนับสนุนการค้นคว้าแหล่งข้อมูล การอธิบายแนวคิดทาง Software Testing การวิเคราะห์กรณีศึกษา Y2K และการเรียบเรียงเนื้อหาให้สอดคล้องกับวัตถุประสงค์ของงาน รวมถึงเสนอแนวทางการวิเคราะห์และเรียบเรียงเนื้อหาในหัวข้อ 4 ถึง 5
